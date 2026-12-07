@@ -1,0 +1,9 @@
+{
+  "time": "2026-12-07T15:53:12.298122+00:00",
+  "pages": 21,
+  "local_links": 93,
+  "sources": 8,
+  "errors": [],
+  "passed": true,
+  "scope": "local links, incoming links, evidence hashes, concept citations; not semantic or remote URL validation"
+}

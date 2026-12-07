@@ -1,0 +1,316 @@
+[
+  {
+    "slide": 1,
+    "refs": [
+      {
+        "page": "concepts/color-basics.md",
+        "sources": [
+          "[S01]",
+          "[S02]"
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 2,
+    "refs": [
+      {
+        "page": "concepts/design-application.md",
+        "sources": [
+          "[S04]",
+          "[S07]",
+          "[S08]"
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 3,
+    "refs": [
+      {
+        "page": "concepts/color-basics.md",
+        "sources": [
+          "[S01]",
+          "[S02]"
+        ]
+      },
+      {
+        "page": "concepts/color-contrast.md",
+        "sources": [
+          "[S06]"
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 4,
+    "refs": [
+      {
+        "page": "concepts/color-basics.md",
+        "sources": [
+          "[S01]",
+          "[S02]"
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 5,
+    "refs": [
+      {
+        "page": "concepts/color-basics.md",
+        "sources": [
+          "[S01]",
+          "[S02]"
+        ]
+      },
+      {
+        "page": "concepts/color-harmony.md",
+        "sources": [
+          "[S01]",
+          "[S03]",
+          "[S04]"
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 6,
+    "refs": [
+      {
+        "page": "concepts/color-properties.md",
+        "sources": [
+          "[S02]",
+          "[S03]"
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 7,
+    "refs": [
+      {
+        "page": "concepts/color-properties.md",
+        "sources": [
+          "[S02]",
+          "[S03]"
+        ]
+      },
+      {
+        "page": "concepts/color-models.md",
+        "sources": [
+          "[S01]",
+          "[S03]"
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 8,
+    "refs": [
+      {
+        "page": "concepts/color-models.md",
+        "sources": [
+          "[S01]",
+          "[S03]"
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 9,
+    "refs": [
+      {
+        "page": "concepts/color-models.md",
+        "sources": [
+          "[S01]",
+          "[S03]"
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 10,
+    "refs": [
+      {
+        "page": "concepts/color-harmony.md",
+        "sources": [
+          "[S01]",
+          "[S03]",
+          "[S04]"
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 11,
+    "refs": [
+      {
+        "page": "concepts/color-harmony.md",
+        "sources": [
+          "[S01]",
+          "[S03]",
+          "[S04]"
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 12,
+    "refs": [
+      {
+        "page": "concepts/color-harmony.md",
+        "sources": [
+          "[S01]",
+          "[S03]",
+          "[S04]"
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 13,
+    "refs": [
+      {
+        "page": "concepts/color-harmony.md",
+        "sources": [
+          "[S01]",
+          "[S03]",
+          "[S04]"
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 14,
+    "refs": [
+      {
+        "page": "concepts/color-psychology.md",
+        "sources": [
+          "[S01]",
+          "[S05]"
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 15,
+    "refs": [
+      {
+        "page": "concepts/color-psychology.md",
+        "sources": [
+          "[S01]",
+          "[S05]"
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 16,
+    "refs": [
+      {
+        "page": "concepts/color-contrast.md",
+        "sources": [
+          "[S06]"
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 17,
+    "refs": [
+      {
+        "page": "concepts/design-application.md",
+        "sources": [
+          "[S04]",
+          "[S07]",
+          "[S08]"
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 18,
+    "refs": [
+      {
+        "page": "concepts/design-application.md",
+        "sources": [
+          "[S04]",
+          "[S07]",
+          "[S08]"
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 19,
+    "refs": [
+      {
+        "page": "concepts/accessibility.md",
+        "sources": [
+          "[S07]",
+          "[S08]"
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 20,
+    "refs": [
+      {
+        "page": "concepts/accessibility.md",
+        "sources": [
+          "[S07]",
+          "[S08]"
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 21,
+    "refs": [
+      {
+        "page": "concepts/color-harmony.md",
+        "sources": [
+          "[S01]",
+          "[S03]",
+          "[S04]"
+        ]
+      },
+      {
+        "page": "concepts/color-properties.md",
+        "sources": [
+          "[S02]",
+          "[S03]"
+        ]
+      },
+      {
+        "page": "concepts/accessibility.md",
+        "sources": [
+          "[S07]",
+          "[S08]"
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 22,
+    "refs": [
+      {
+        "page": "concepts/design-application.md",
+        "sources": [
+          "[S04]",
+          "[S07]",
+          "[S08]"
+        ]
+      },
+      {
+        "page": "concepts/accessibility.md",
+        "sources": [
+          "[S07]",
+          "[S08]"
+        ]
+      }
+    ]
+  }
+]

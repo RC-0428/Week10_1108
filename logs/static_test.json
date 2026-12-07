@@ -1,0 +1,34 @@
+{
+  "tests": [
+    {
+      "name": "22 slides",
+      "passed": true
+    },
+    {
+      "name": "black luminance",
+      "passed": true
+    },
+    {
+      "name": "white luminance",
+      "passed": true
+    },
+    {
+      "name": "black white ratio",
+      "passed": true
+    },
+    {
+      "name": "same color ratio",
+      "passed": true
+    },
+    {
+      "name": "hue wrap",
+      "passed": true
+    },
+    {
+      "name": "all visuals generate",
+      "passed": true
+    }
+  ],
+  "passed": 7,
+  "failed": 0
+}

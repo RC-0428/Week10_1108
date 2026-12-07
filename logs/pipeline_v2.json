@@ -1,0 +1,27 @@
+{
+  "version": "v2",
+  "time": "2026-12-07T15:53:11.352036+00:00",
+  "events": [
+    {
+      "node": "Wiki Retriever",
+      "errors": [],
+      "passed": true
+    },
+    {
+      "node": "Content Validator (before render)",
+      "errors": [],
+      "passed": true
+    },
+    {
+      "node": "Environment Preflight",
+      "errors": [],
+      "passed": true
+    },
+    {
+      "node": "HTML Generator",
+      "errors": [],
+      "passed": true
+    }
+  ],
+  "scope": "index lookup, source mapping, required fields, JS data generation; semantic review by assistant separately"
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "S01",
+    "title": "The color wheel explained and how colors work together",
+    "organization": "Adobe",
+    "url": "https://www.adobe.com/express/learn/blog/color-wheel-explained",
+    "scope": "公開文章擷取",
+    "sha256": "526abef1b460fa49ce5dd7a4186f74ee09287565355d64a05b06eaa8801d43fd"
+  },
+  {
+    "id": "S02",
+    "title": "Munsell: The Universal Language of Color",
+    "organization": "X-Rite",
+    "url": "https://www.xrite.com/-/media/xrite/files/literature/l10/l10-300_l10-399/l10-315_munsell_defining_color_multipage_brochure/l10-315_munsell_defining_color_en.pdf",
+    "scope": "PDF 第3、5頁擷取",
+    "sha256": "822e548e2dd77f53c8c15f197ab929d3b05cafdd0655e2054fb89ad9ccabc28a"
+  },
+  {
+    "id": "S03",
+    "title": "CSS color values",
+    "organization": "MDN",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Colors/Color_values",
+    "scope": "公開文章擷取",
+    "sha256": "e8675a42365251739fcf55a5369b36b3e2875d8b1e53b6da54760818720cd3e0"
+  },
+  {
+    "id": "S04",
+    "title": "What is Color Harmony?",
+    "organization": "IxDF",
+    "url": "https://assets.interaction-design.org/literature/topics/color-harmony",
+    "scope": "公開文章擷取",
+    "sha256": "3d262f312597a80851c855ea1bceb1d7228d9849b225ed7f558ae8cd5ff0d075"
+  },
+  {
+    "id": "S05",
+    "title": "Color Psychology: Effects of Perceiving Color on Psychological Functioning in Humans",
+    "organization": "Elliot & Maier",
+    "url": "https://doi.org/10.1146/annurev-psych-010213-115035",
+    "scope": "僅公開摘要",
+    "sha256": "514e91a85be907444dabb329fb183785814197768ebcd938fb32ce51826c9d92"
+  },
+  {
+    "id": "S06",
+    "title": "Simultaneous Color Contrast Examples",
+    "organization": "UC San Diego",
+    "url": "https://aardvark.ucsd.edu/color/albers_examples.html",
+    "scope": "公開文章擷取",
+    "sha256": "d763036588bcac90076d2fae32247471f327ee04d3e452825095d5aa34d334ca"
+  },
+  {
+    "id": "S07",
+    "title": "What is Color in UX Design?",
+    "organization": "IxDF",
+    "url": "https://ixdf.org/literature/topics/color",
+    "scope": "公開文章擷取",
+    "sha256": "711d316129e07c0c4cfc28ccb59fad1882bcba5e99eeaa86052d368145b0370d"
+  },
+  {
+    "id": "S08",
+    "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
+    "organization": "W3C",
+    "url": "https://www.w3.org/TR/wcag/",
+    "scope": "公開規範 1.4.1、1.4.3 擷取",
+    "sha256": "ab246250e27cd7aaa306c451548d5abc2269ee0bc40b5b62d4cd3227474ff7e6"
+  }
+]

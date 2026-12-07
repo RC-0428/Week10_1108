@@ -1,0 +1,2 @@
+Initial browser run: net::ERR_BLOCKED_BY_ADMINISTRATOR on file://; no tests executed.
+Second attempt: localhost HTTP also blocked by administrator; no browser assertions executed.
